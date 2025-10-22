@@ -1,0 +1,39 @@
+[
+    {
+        "admin": [
+            "leer",
+            "escribir"
+        ],
+        "actual": true
+    },
+    {
+        "Cristian": [
+            "leer",
+            "escribir"
+        ],
+        "actual": false
+    },
+    {
+        "Carlos": [
+            "leer"
+        ],
+        "actual": false
+    },
+    {
+        "Cesar": [
+            "escribir"
+        ],
+        "actual": false
+    },
+    {
+        "Invitado": [],
+        "actual": false
+    },
+    {
+        "nuevo": [
+            "leer",
+            "escribir"
+        ],
+        "actual": false
+    }
+]
